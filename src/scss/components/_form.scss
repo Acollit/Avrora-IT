@@ -1,0 +1,166 @@
+.form {
+  margin-bottom: 20px;
+
+  @include tablet {
+    margin-bottom: 10px;
+  }
+
+  &__content {
+    border-radius: 40px;
+    background: #fff;
+    padding: 40px;
+
+    @include tablet {
+      border-radius: 20px;
+      padding: 40px 20px;
+    }
+
+    @include mobile {
+      border-radius: 10px;
+      padding: 20px 10px;
+    }
+  }
+
+  &__wrapper {
+    max-width: 850px;
+    margin: 0 auto;
+
+
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+  }
+
+
+  &__title {
+    margin: 0;
+    margin-bottom: 20px;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 100%;
+    text-transform: uppercase;
+    color: #003252;
+    text-align: center;
+
+    @include tablet {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    @include mobile {
+      margin-bottom: 5px;
+      font-size: 20px;
+      text-align: left;
+    }
+  }
+
+  &__descr {
+    margin: 0;
+    margin-bottom: 30px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 20px;
+    color: #003252;
+    text-align: center;
+
+    @include tablet {
+      margin-bottom: 20px;
+      font-size: 16px;
+    }
+
+    @include mobile {
+      font-size: 14px;
+      text-align: left;
+      margin-bottom: 15px;
+    }
+  }
+
+  &__input {
+    display: block;
+    margin-bottom: 20px;
+    padding: 20px;
+    background: #f4f7ff;
+    border-radius: 20px;
+    width: 100%;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 32px;
+    color: rgba(0, 50, 82, 1);
+
+    &::placeholder {
+      color: rgba(0, 50, 82, 0.52);
+    }
+
+    @include tablet {
+      font-size: 20px;
+      padding: 15px;
+      margin-bottom: 10px;
+    }
+
+    @include mobile {
+      font-size: 14px;
+      border-radius: 10px;
+    }
+  }
+
+  &__checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 30px;
+
+    @include tablet {
+      margin-bottom: 20px;
+    }
+  }
+
+  &__check {
+    border-radius: 4px;
+    min-width: 41px;
+    height: 41px;
+    background: #f4f7ff;
+
+    @include tablet {
+      min-width: 21px;
+      height: 21px;
+    }
+  }
+
+  &__span {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 20px;
+    color: #003252;
+
+    @include tablet {
+      font-size: 14px;
+    }
+
+    a {
+      color: #008ff2;
+    }
+  }
+
+  &__btn {
+    width: 100%;
+    padding: 20px;
+    background: #008ff2;
+    border-radius: 20px;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 32px;
+    color: #fff;
+
+    @include tablet {
+      font-size: 16px;
+      padding: 11px;
+    }
+
+    @include mobile {
+      padding: 15px;
+    }
+  }
+}

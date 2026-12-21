@@ -1,0 +1,135 @@
+.header {
+  padding: 20px 0;
+
+  &__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 40px;
+    background: #fff;
+    padding: 16px 40px;
+
+    @include big-desktop {
+      padding: 16px 20px;
+    }
+  }
+
+  &__logo {
+    @include big-desktop {
+      width: 188px;
+    }
+  }
+
+  &__nav {
+    background: #f4f7ff;
+    border-radius: 15px;
+    display: flex;
+
+    @include tablet {
+      display: none;
+    }
+
+  }
+
+  &__link {
+    display: block;
+    padding: 15px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 20px;
+    color: #003252;
+
+
+    &--active {
+      color: #fff;
+      background: #008ff2;
+      border-radius: 15px;
+    }
+
+    @include big-desktop {
+      font-size: 16px;
+    }
+
+    &:first-child {
+      padding-left: 20px;
+    }
+
+    &:last-child {
+      padding-right: 20px;
+    }
+  }
+
+  &__btns {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  &__search {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background: #008ff2;
+
+    @include big-desktop {
+      width: 48px;
+      height: 48px;
+      padding: 10px;
+    }
+
+    @include mobile {
+      display: none;
+    }
+  }
+
+  &__phone {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background: #008ff2;
+
+    @include big-desktop {
+      width: 48px;
+      height: 48px;
+      padding: 10px;
+    }
+
+    @include mobile {
+      display: none;
+    }
+  }
+
+  &__tel {
+    display: block;
+    margin-right: 10px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 20px;
+    color: #003252;
+
+    @include mobile {
+      display: none;
+    }
+  }
+}
+
+
+.burger {
+  display: none;
+  border-radius: 14px;
+  width: 48px;
+  height: 48px;
+  background: #008ff2;
+  align-items: center;
+  justify-content: center;
+
+  @include tablet {
+    display: flex;
+  }
+}

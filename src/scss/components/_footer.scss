@@ -1,0 +1,237 @@
+.footer {
+  margin-bottom: 20px;
+
+  &__content {
+    border-radius: 40px;
+    background: #fff;
+    padding: 40px;
+
+    @include tablet {
+      border-radius: 20px;
+      padding: 40px 20px;
+    }
+
+
+  }
+
+  &__wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(0, 50, 82, 0.17);
+
+    @include tablet {
+      gap: 20px;
+    }
+
+    @include mobile {
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+  }
+
+  &__bot {
+    display: flex;
+    align-items: center;
+    gap: 300px;
+
+    @include tablet {
+      gap: 20px;
+    }
+
+    @include mobile {
+      flex-direction: column-reverse;
+      justify-content: center;
+    }
+  }
+
+  &__cop {
+    margin: 0;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    color: rgba(0, 50, 82, 0.29);
+
+    @include tablet {
+      font-size: 14px;
+    }
+
+    @include mobile {
+      text-align: center;
+    }
+  }
+
+  &__polit {
+    margin: 0;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    color: rgba(0, 50, 82, 0.29);
+
+    @include tablet {
+      font-size: 14px;
+    }
+
+    @include mobile {
+      text-align: center;
+    }
+  }
+
+  &__box {
+    max-width: 305px;
+  }
+
+  &__logo {
+    display: block;
+    margin-bottom: 25px;
+
+    @include mobile {
+      margin-bottom: 20px;
+      img {
+        display: block;
+        margin: 0 auto;
+      }
+    }
+  }
+
+  &__time {
+    margin: 0;
+    margin-bottom: 10px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 20px;
+    color: rgba(0, 50, 82, 0.59);
+
+    @include tablet {
+      font-size: 16px;
+    }
+
+    @include mobile {
+      text-align: center;
+    }
+  }
+
+  &__phone {
+    display: block;
+    margin: 0;
+    margin-bottom: 10px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 20px;
+    color: #003252;
+
+    @include tablet {
+      font-size: 16px;
+    }
+
+    @include mobile {
+      text-align: center;
+    }
+  }
+
+  &__address {
+    display: block;
+    margin: 0;
+    margin-bottom: 10px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 20px;
+    color: #003252;
+
+    @include tablet {
+      font-size: 16px;
+    }
+
+    @include mobile {
+      text-align: center;
+    }
+  }
+
+  &__mail {
+    display: block;
+    margin: 0;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 20px;
+    color: #003252;
+
+    @include tablet {
+      font-size: 16px;
+    }
+
+    @include mobile {
+      text-align: center;
+    }
+  }
+
+  &__inner {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    @include mobile {
+      grid-template-columns: repeat(1, 1fr);
+
+    }
+  }
+
+  &__item {
+    max-width: 415px;
+
+    @include big-desktop {
+      max-width: 315px;
+    }
+
+    @include tablet {
+      max-width: 210px;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    @include mobile {
+      align-items: center;
+      justify-content: center;
+    }
+  }
+
+  &__link {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 20px;
+    color: rgba(0, 50, 82, 0.59);
+
+    @include tablet {
+      font-size: 16px;
+    }
+
+    @include mobile {
+      text-align: center;
+    }
+  }
+
+  &__name {
+    margin: 0;
+    margin-bottom: 29px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 74%;
+    text-transform: uppercase;
+    color: #003252;
+
+    @include tablet {
+      font-size: 20px;
+    }
+
+    @include mobile {
+      text-align: center;
+    }
+  }
+}

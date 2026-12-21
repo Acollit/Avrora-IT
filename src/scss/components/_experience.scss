@@ -1,0 +1,120 @@
+.experience {
+  margin-bottom: 20px;
+
+  @include tablet {
+    margin-bottom: 10px;
+  }
+
+  &__content {
+    border-radius: 40px;
+    background: #fff;
+    padding: 40px;
+
+    @include tablet {
+      border-radius: 20px;
+      padding: 40px 20px;
+    }
+
+    @include mobile {
+      border-radius: 10px;
+      padding: 20px 10px;
+    }
+  }
+
+  &__wrapper {
+    position: relative;
+  }
+
+
+  &__swiper {}
+
+  &__top {
+    margin: 0 auto;
+    max-width: 850px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+  }
+
+  &__btns {
+    display: flex;
+    gap: 20px;
+  }
+
+  &__prev {
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    background: #008ff2;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: -50px;
+    z-index: 2;
+
+    @include tablet {
+      display: none;
+    }
+  }
+
+  &__next {
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    background: #008ff2;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: -50px;
+    z-index: 2;
+
+    @include tablet {
+      display: none;
+    }
+  }
+
+  &__title {
+    margin: 0;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 100%;
+    text-transform: uppercase;
+    color: #003252;
+
+    @include tablet {
+      font-size: 20px;
+    }
+  }
+
+  &__item {
+    border-radius: 40px;
+    padding: 20px;
+    height: 200px;
+    max-width: 415px;
+    background: #f4f7ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @include tablet {
+      height: 105px;
+      border-radius: 16px;
+
+      img {
+        height: 100%;
+        object-fit: contain;
+      }
+    }
+  }
+}

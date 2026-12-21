@@ -1,0 +1,232 @@
+.tools {
+  margin-bottom: 20px;
+
+  @include tablet {
+    margin-bottom: 10px;
+  }
+
+  &__content {
+    border-radius: 40px;
+    background: #fff;
+    padding: 40px;
+
+    @include tablet {
+      border-radius: 20px;
+      padding: 40px 20px;
+    }
+
+    @include mobile {
+      border-radius: 10px;
+      padding: 20px 10px;
+    }
+
+  }
+
+  &__title {
+    max-width: 850px;
+    margin: 0 auto;
+    margin-bottom: 30px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 100%;
+    text-transform: uppercase;
+    text-align: center;
+    color: #003252;
+
+    @include tablet {
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+  }
+
+  &__wrapper {
+    border: 3px solid #008ff2;
+    border-radius: 20px;
+    overflow: hidden;
+
+
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+
+
+
+
+    width: 100%;
+
+    &:nth-child(1) {
+      background: #008ff2;
+
+      .tools__inner {
+        &:nth-child(1) {
+          &::before {
+            content: 'Основные функции';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            bottom: -16px;
+            font-family: var(--font-family);
+            font-weight: 500;
+            font-size: 36px;
+            line-height: 100%;
+
+            text-align: center;
+            color: #FFF;
+            background-color: #008ff2;
+            width: 420px;
+
+            @include tablet {
+              font-size: 25px;
+              width: 320px;
+            }
+
+            @include mobile {
+              font-size: 20px;
+              bottom: -10px;
+            }
+          }
+        }
+
+        border-bottom: 3px solid #FFF;
+      }
+    }
+
+    &:nth-child(2) {
+      background: #FFF;
+
+      .tools__inner {
+        &:nth-child(1) {
+          border-bottom: 3px solid #008ff2;
+
+          &::before {
+            content: 'Доп. функции';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            bottom: -16px;
+            font-family: var(--font-family);
+            font-weight: 500;
+            font-size: 36px;
+            line-height: 100%;
+
+            text-align: center;
+            color: #008ff2;
+            background-color: #FFF;
+            width: 420px;
+
+            @include tablet {
+              font-size: 25px;
+              width: 320px;
+            }
+
+            @include mobile {
+              font-size: 20px;
+              bottom: -10px;
+            }
+          }
+
+          .tools__text {
+            &:last-child {
+              grid-column: 2 span;
+
+              @include mobile {
+                grid-column: 1 span;
+              }
+            }
+
+          }
+        }
+
+
+
+
+      }
+
+      .tools__text {
+        color: #003252;
+      }
+    }
+  }
+
+  &__inner {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 20px;
+    padding: 40px;
+    position: relative;
+
+    @include tablet {
+      padding: 40px 20px;
+    }
+
+    @include mobile {
+      padding: 30px 15px;
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  &__text {
+    margin: 0;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px;
+    color: #fff;
+
+    @include tablet {
+      font-size: 16px;
+    }
+
+    @include mobile {
+      font-size: 14px;
+    }
+  }
+
+  &__descr {
+    margin: 0;
+    margin-bottom: 30px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 20px;
+    color: rgba(0, 50, 82, 0.59);
+    text-align: center;
+  }
+
+  &__imgs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+
+    div {
+      position: relative;
+
+      &:nth-child(2) {
+        &::before {
+          content: '';
+          position: absolute;
+          left: -50px;
+          top: 50%;
+          transform: translateY(-50%);
+          height: 20px;
+          width: 1px;
+          background-color: #3d3d3d;
+        }
+
+        &::after {
+          content: '';
+          position: absolute;
+          top: 50%;
+          transform: translateY(-50%);
+          right: -50px;
+          height: 20px;
+          width: 1px;
+          background-color: #3d3d3d;
+        }
+      }
+    }
+  }
+}
